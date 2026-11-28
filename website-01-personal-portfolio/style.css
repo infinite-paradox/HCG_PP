@@ -675,3 +675,99 @@ address a:hover {
   line-height: 1.6;
   color: var(--ink-muted);
 }
+
+/* ========================= 07 Work schedule and specimen ========================= */
+.schedule {
+  margin-block-start: var(--s-6);
+  border-block-end: var(--hairline) solid var(--rule);
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  margin-inline: calc(var(--s-3) * -1);
+  padding: var(--s-5) var(--s-3);
+  border-block-start: var(--hairline) solid var(--rule);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.project:hover {
+  background-color: var(--wash);
+}
+
+.project__fig {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.project_title {
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.project__desc {
+  max-width: 46ch;
+  margin-block-start: var(--s-2);
+  font-size: 0.9275rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.project__meta {
+  display: flex;
+  flex-wrap: wrap;
+  grid-area: var(--s-1) var(--s-2);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1em;
+  line-height: 1.6;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.project__meta > * + *::before {
+  content: ".";
+  margin-inline-end: var(--s-2);
+  color: var(--rule);
+}
+.project_arrow {
+  display: none;
+  font-family: var(--font-mono);
+  color: var(--rule);
+}
+
+.specimen {
+  margin-block-start: var(--s-7);
+}
+
+.specimen__img {
+  width: 100%;
+  border: var(--hairline) solid var(--rule);
+  background-color: var(--plate);
+}
+
+.specimen__figcaption {
+  max-width: 62ch;
+  margin-block-start: var(--s-3);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.06em;
+  line-height: 1.7;
+  color: var(--ink-muted);
+}
+
+.specimen__label {
+  display: block;
+  margin-block-end: var(--s-1);
+  color: var(--ink);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
