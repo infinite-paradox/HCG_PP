@@ -1011,3 +1011,74 @@ address a:hover {
 .colophon__legal a:hover {
   text-decoration-color: var(--plate-ink);
 }
+
+/* ========================= 12 Motion ========================= */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes breathe {
+  from {
+    opacity: 0.5;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+}
+
+@keyframes marker {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.45;
+  }
+}
+
+.hero__eyebrow {
+  --i: 0;
+}
+.hero__copy .hero__name {
+  --i: 1;
+}
+.hero__statement {
+  --i: 2;
+}
+.hero__bio {
+  --i: 3;
+}
+.hero__status {
+  --i: 4;
+}
+.hero__actions {
+  --i: 5;
+}
+.hero__plate-wrap {
+  --i: 3;
+}
+
+.hero__eyebrow,
+.hero__name,
+.hero__statement,
+.hero__bio,
+.hero__status,
+.hero__actions,
+.hero__plate-wrap {
+  animation: rise var(--dur-slow) var(--ease) both;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
