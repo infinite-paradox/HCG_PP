@@ -981,3 +981,33 @@ address a:hover {
   font-size: 0.875rem;
   color: rgba(242, 239, 231, 0.72);
 }
+
+/* ========================= 11 Colophon ========================= */
+.colophon {
+  background-color: var(--ink);
+  color: var(--plate-ink);
+  border-block-start: 1px solid rgba(242, 239, 231, 0.18);
+}
+
+.colophon__inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2) var(--s-5);
+  justify-content: space-between;
+  padding-block: var(--s-5);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.08em;
+  line-height: 1.7;
+  text-transform: uppercase;
+  color: #b9bcb6;
+}
+
+.colophon__legal a {
+  text-decoration-color: rgba(242, 239, 231, 0.4);
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+
+.colophon__legal a:hover {
+  text-decoration-color: var(--plate-ink);
+}
