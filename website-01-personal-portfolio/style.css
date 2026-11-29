@@ -771,3 +771,55 @@ address a:hover {
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
+
+/* ========================= 08 Approach ========================= */
+
+.section--approach {
+  background-color: var(--paper-2);
+}
+
+.principles {
+  margin-block-start: var(--s-6);
+  border-block-end: var(--hairline) solid var(--rule);
+}
+
+.principle {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-2);
+  padding-block: var(--s-5);
+  border-block-start: var(--hairline) solid var(--rule);
+}
+
+.principle__num {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: var(--accent);
+}
+
+.principle__body h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.principle__body p {
+  max-width: 62ch;
+  margin-block-start: var(--s-3);
+  color: var(--ink-soft);
+}
+
+.principle__deliverable {
+  margin-block-start: var(--s-3);
+  font-family: var(--font-mono);
+  font-size: 0.625rem;
+  letter-spacing: 0.1rem;
+  line-height: 1.6;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
