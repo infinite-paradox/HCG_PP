@@ -1315,3 +1315,55 @@ address a:hover {
     border-inline: 0;
   }
 }
+
+/* ========================= 14 Reduced motion and print ========================= */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-duration: 0.01ms !important;
+  }
+
+  .dest-plate:hover .dest-plate__arrow,
+  .plate-button:hover .plate-button__arrow,
+  .project:hover .project__arrow {
+    transform: none;
+  }
+
+  .lamp::after {
+    display: none;
+  }
+}
+
+@media print {
+  body {
+    padding-inline-start: 0;
+    background-color: #fff;
+    color: #000;
+  }
+
+  .masthead,
+  .survey-rule,
+  .hero__actions,
+  .skip-link {
+    display: none;
+  }
+
+  .hero::before,
+  .section--contact,
+  .colophon {
+    background: none;
+    color: #000;
+  }
+
+  .section--contact .tab {
+    background-color: #000;
+    color: #fff;
+  }
+
+  .project {
+    break-inside: avoid;
+  }
+}
