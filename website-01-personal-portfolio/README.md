@@ -1,3 +1,7 @@
+![Personal portfolio cover](./share/Personal-Portfolio_Cover.png)
+
+<div align="center">
+
 # Website 01 — Personal Portfolio
 
 **Level:**
@@ -6,7 +10,10 @@ Beginner
 **Technology:**
 HTML5 + CSS3. No CSS framework, no JavaScript, no build step.
 
-**Pages:**
+</div>
+
+## **Pages:**
+
 1 page — `index.html`
 
 **Design Style:**
@@ -20,7 +27,7 @@ HTML5 + CSS3. No CSS framework, no JavaScript, no build step.
 - **Accessibility** — skip link, landmarks, visible 2 px focus rings (paper-coloured on dark bands), 44 px minimum targets, contrast-checked palette, decorative elements hidden from assistive technology, meaningful `alt` text, reduced-motion support.
 - **SEO / metadata** — contextual title and description, canonical placeholder, Open Graph and Twitter/X cards, `theme-color`, SVG favicon.
 
-**Folder Structure:**
+## **Folder Structure:**
 
 ```text
 website-01-personal-portfolio/
@@ -38,7 +45,7 @@ The shared `../src/` directory is not present in this workspace, so the project 
 **How to Open:**
 Open `index.html` in a modern browser.
 
-**Important Static Limitations:**
+## **Important Static Limitations:**
 
 - No JavaScript anywhere: no menu toggle, no filtering, no form, no scroll-spy navigation.
 - Mobile navigation is the same four in-page links wrapped onto two rows — deliberately not a drawer.
